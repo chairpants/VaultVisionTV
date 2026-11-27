@@ -26,3 +26,7 @@ Run tools/check-items.py to see exactly which items died.
 - 2026-11-17 **Animaniacs** (`Animaniacs`): no usable episodes -- every item it points at is dead
 - 2026-11-17 **Tiny Toon Adventures** (`TinyToonAdventures`): no usable episodes -- every item it points at is dead
 - 2026-11-17 **Monster Rancher** (`MonsterRancher`): no usable episodes -- every item it points at is dead
+- 2026-11-27 **Batfink** (`Batfink`): no usable episodes -- every item it points at is dead
+- 2026-11-27 **Blade Runner** (`BladeRunner`): no usable episodes -- every item it points at is dead
+- 2026-11-27 **Mobile Suit Gundam SEED** (`MobileSuitGundamSEED`): no usable episodes -- every item it points at is dead
+- 2026-11-27 **Salute Your Shorts** (`SaluteYourShorts`): no usable episodes -- every item it points at is dead
