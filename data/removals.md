@@ -34,3 +34,5 @@ Run tools/check-items.py to see exactly which items died.
 - 2026-12-09 **MacGyver** (`MacGyver`): no usable episodes -- every item it points at is dead
 - 2026-12-09 **Teenage Mutant Ninja Turtles** (`TeenageMutantNinjaTurtles`): no usable episodes -- every item it points at is dead
 - 2026-12-09 **Twin Peaks** (`TwinPeaks`): no usable episodes -- every item it points at is dead
+- 2026-12-11 **Jem and the Holograms** (`Jem`): no usable episodes -- every item it points at is dead
+- 2026-12-11 **Super Friends (1973)** (`SuperFriends`): no usable episodes -- every item it points at is dead
