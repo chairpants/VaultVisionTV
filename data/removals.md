@@ -38,3 +38,5 @@ Run tools/check-items.py to see exactly which items died.
 - 2026-12-11 **Super Friends (1973)** (`SuperFriends`): no usable episodes -- every item it points at is dead
 - 2026-12-16 **Night Court** (`NightCourt`): no usable episodes -- every item it points at is dead
 - 2026-12-21 **The Golden Girls** (`GoldenGirls`): no usable episodes -- every item it points at is dead
+- 2026-12-23 **The Fairly OddParents** (`FairlyOddParents`): no usable episodes -- every item it points at is dead
+- 2026-12-23 **The Incredible Hulk (1996)** (`IncredibleHulk1996`): no usable episodes -- every item it points at is dead
