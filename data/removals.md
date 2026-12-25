@@ -40,3 +40,4 @@ Run tools/check-items.py to see exactly which items died.
 - 2026-12-21 **The Golden Girls** (`GoldenGirls`): no usable episodes -- every item it points at is dead
 - 2026-12-23 **The Fairly OddParents** (`FairlyOddParents`): no usable episodes -- every item it points at is dead
 - 2026-12-23 **The Incredible Hulk (1996)** (`IncredibleHulk1996`): no usable episodes -- every item it points at is dead
+- 2026-12-25 **Peabody's Improbable History** (`PeabodysImprobableHistory`): no usable episodes -- every item it points at is dead
