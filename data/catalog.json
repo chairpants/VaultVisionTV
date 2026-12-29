@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:11:59Z",
+ "generatedAt": "2026-12-29T13:59:07Z",
  "genres": [
   "Action & Adventure",
   "Animation",
@@ -381614,34 +381614,6 @@
      "title": "SNICK - 04/09/1994"
     },
     {
-     "code": "04/09/1994 (Pete & Pete)",
-     "crop": null,
-     "durationSec": 6982,
-     "fileHint": null,
-     "index": 50,
-     "introSkipSec": 0,
-     "itemId": "snick-04-09-94-pete-pete",
-     "key": "snick-04-09-94-pete-pete",
-     "movieTitle": null,
-     "name": "",
-     "seasonNum": 1,
-     "title": "SNICK - 04/09/1994 (Pete & Pete)"
-    },
-    {
-     "code": "04/23/1994",
-     "crop": null,
-     "durationSec": 7069,
-     "fileHint": null,
-     "index": 51,
-     "introSkipSec": 0,
-     "itemId": "16-snick-04-23-94-ferguson",
-     "key": "16-snick-04-23-94-ferguson",
-     "movieTitle": null,
-     "name": "",
-     "seasonNum": 1,
-     "title": "SNICK - 04/23/1994"
-    },
-    {
      "code": "05/07/1994",
      "crop": null,
      "durationSec": 7447,
@@ -381926,7 +381898,7 @@
    "grouping": "flat",
    "id": "SNICK",
    "title": "SNICK",
-   "totalDurationSec": 533589
+   "totalDurationSec": 519538
   },
   "SaluteYourShorts": {
    "artUrl": "https://chairpants.github.io/VaultVision/art/SaluteYourShorts.png",
